@@ -21,7 +21,7 @@ const GROUPS = [
     text: "Do companies with fancier annual reports earn more? A regression on 65 companies found no reliable link.",
     links: [["Read the results", "#research"]] },
   { id: "ml", title: "ML", type: "Experiment",
-    text: "Counting sheep with three methods, and comparing a specialised model with an LLM on store shelves.",
+    text: "Three tasks for machine learning: counting sheep in an aerial photo, finding empty spots on store shelves, and predicting which hotel guests will cancel.",
     links: [["Read the results", "#ml"]] },
  ]},
  { id: "assignment-2", title: "Assignment 2", projects: [

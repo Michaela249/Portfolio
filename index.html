@@ -75,16 +75,16 @@ code{font-size:.9em;overflow-wrap:anywhere}
 {
 const $=i=>document.getElementById(i),all=GROUPS.flatMap(g=>g.projects),home=NAME+" AI portfolio";
 $('name').textContent=NAME;$('intro').textContent=INTRO;
-// The receipt app needs its own web address (GitHub Pages), so its link is hidden inside Claude's preview.
+// The receipt app and the shelf website need their own web address (GitHub Pages), so their links are hidden inside Claude's preview.
 const preview=location.host.includes('claude');
-const links=(p,now)=>p.links.filter(([,u])=>!(preview&&u.startsWith('receipt-app'))).map(([t,u])=>u==='#'+now?`<span aria-current="page">${t}</span>`:`<a href="${u}">${t}</a>`).join('');
+const links=(p,now)=>p.links.filter(([,u])=>!(preview&&/^(receipt-app|shelves)/.test(u))).map(([t,u])=>u==='#'+now?`<span aria-current="page">${t}</span>`:`<a href="${u}">${t}</a>`).join('');
 $('groups').innerHTML=GROUPS.map(g=>`<section class="g" id="${g.id}"><h2>${g.title}</h2><div>${g.projects.map(p=>`<article class="p"><div class="t"><h3>${p.title}</h3><span>${p.type}</span></div><p>${p.text}</p><div class="go">${links(p)}</div></article>`).join('')}</div></section>`).join('');
 let y=0,open=false;
 const show=()=>{
  const k=location.hash.slice(1),d=Object.hasOwn(PAGES,k)&&PAGES[k];
  if(d&&!open)y=scrollY;
  $('home').hidden=!!d;$('page').hidden=!d;
- if(d){const p=all.find(x=>x.id===d.project);$('ptitle').textContent=d.title;$('pkind').textContent=p.title;$('plinks').innerHTML=p.links.length>1?links(p,k):'';$('pbody').innerHTML=d.body;document.title=d.title;scrollTo(0,0);if(k)$('ptitle').focus({preventScroll:true})}
+ if(d){const p=all.find(x=>x.id===d.project);$('ptitle').textContent=d.title;$('pkind').textContent=p.title;$('plinks').innerHTML=p.links.length>1?links(p,k):'';$('pbody').innerHTML=d.body;if(preview)$('pbody').querySelectorAll('a[href^="shelves"]').forEach(a=>a.parentNode.remove());document.title=d.title;scrollTo(0,0);if(k)$('ptitle').focus({preventScroll:true})}
  else{document.title=home;if(k)$(k)?.scrollIntoView();else if(open)scrollTo(0,y)}
  open=!!d};
 $('back').onclick=e=>{e.preventDefault();if(open&&y){const t=y;location.hash='';show();scrollTo(0,t)}else location.hash=''};

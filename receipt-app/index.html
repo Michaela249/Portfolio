@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Receipt Check</title>
+  <meta name="description" content="Reads expense receipts in the browser with OCR, sorts them into categories and marks which ones need a human check.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=2026-11-27-5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <div class="top-inner">
+      <a class="brand" href="#receipts" aria-label="Receipt Check, go to receipts">
+        <span class="brand-lamps" aria-hidden="true"><i></i><i></i><i></i></span>
+        Receipt Check
+      </a>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#add" data-tab="add">Add receipts</a>
+        <a href="#receipts" data-tab="receipts">Receipts <span class="badge" id="badge-review" hidden></span></a>
+        <a href="#dashboard" data-tab="dashboard">Dashboard</a>
+        <a href="#accuracy" data-tab="accuracy">Accuracy</a>
+        <a href="#settings" data-tab="settings">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="notice" id="notice" role="status" hidden></div>
+
+  <main id="main" tabindex="-1">
+    <div id="view"></div>
+  </main>
+
+  <footer class="foot">
+    Receipts are read and stored in this browser only. Nothing is uploaded.
+  </footer>
+
+  <!-- OCR and PDF libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script>
+    if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc =
+      "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  </script>
+
+  <!-- App -->
+  <script src="js/config.js?v=2026-11-27-5"></script>
+  <script src="js/merchants.js?v=2026-11-27-5"></script>
+  <script src="js/parse.js?v=2026-11-27-5"></script>
+  <script src="js/rules.js?v=2026-11-27-5"></script>
+  <script src="js/fx.js?v=2026-11-27-5"></script>
+  <script src="js/image.js?v=2026-11-27-5"></script>
+  <script src="js/ocr.js?v=2026-11-27-5"></script>
+  <script src="js/store.js?v=2026-11-27-5"></script>
+  <script src="js/app.js?v=2026-11-27-5"></script>
+</body>
+</html>

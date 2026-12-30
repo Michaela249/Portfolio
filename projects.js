@@ -1,0 +1,55 @@
+/* The list of projects. To change a text or add a link, edit it here.
+   Links: "https://..." opens a website, "#name" opens a report from pages.js. */
+const NAME = "Michaela Sokolová";
+const INTRO = "What I built, automated and tested with AI during one semester at the University of Southern Denmark.";
+const GH = "https://github.com/Michaela249/";
+const GROUPS = [
+ { id: "assignment-1", title: "Assignment 1", projects: [
+  { id: "pokemon", title: "Pokemon", type: "Website",
+    text: "Should I evolve this Pokemon? A small website where you search for a Pokemon and check whether evolving it is worth it. Built during class with the free version of Gemini.",
+    links: [["Open website", "https://michaela249.github.io/Pokemon-case/"], ["Code", GH + "Pokemon-case"]] },
+  { id: "pcards", title: "PCards", type: "App",
+    text: "P-card Audit Explorer, an app for reviewing company card purchases. It flags spending over the limits, split purchases and round amounts as items to follow up.",
+    links: [["Open app", "https://p-card.onrender.com"], ["Code", GH + "P-card"]] },
+  { id: "invoices", title: "Invoices", type: "Experiment",
+    text: "Four ways to pull data out of 50 invoices, from fixed rules to a combined method that groups invoices, switches models and repairs its own gaps.",
+    links: [["Read the comparison", "#invoices"]] },
+  { id: "policies", title: "Policies", type: "App",
+    text: "A company policy assistant that answers one question in three ways: keyword search, an AI that reads every policy, and an AI that reads only the most relevant ones.",
+    links: [["Open app", "https://policy-assistant-7za3.onrender.com/"], ["Read the results", "#policies"], ["Code", GH + "Policies"]] },
+  { id: "research", title: "Research", type: "Research",
+    text: "Do companies with fancier annual reports earn more? A regression on 65 companies found no reliable link.",
+    links: [["Read the results", "#research"]] },
+  { id: "ml", title: "ML", type: "Experiment",
+    text: "Counting sheep with three methods, and comparing a specialised model with an LLM on store shelves.",
+    links: [["Read the results", "#ml"]] },
+ ]},
+ { id: "assignment-2", title: "Assignment 2", projects: [
+  { id: "examstudio", title: "ExamStudio", type: "Website",
+    text: "A practice website for the oral exam in Data Analytics in Accounting. It shows students how long each question really took them.",
+    links: [["Open website", "https://exam-studio.onrender.com/"], ["Read what I added", "#examstudio"], ["Code", GH + "Exam-studio"]] },
+  { id: "workflows", title: "Workflows", type: "Workflow",
+    text: "Two AI workflows: a monthly customer experience report made from product reviews, and a support assistant that learns from an expert's corrections.",
+    links: [["August report", "#cx-august"], ["September report", "#cx-september"], ["Teach the assistant", "#teach"]] },
+  { id: "build-a-case", title: "Build-A-Case", type: "App",
+    text: "Receipt Check reads photos of employee receipts and marks each one green, yellow or red. In the test, no green receipt contained a mistake.",
+    links: [["Open app", "receipt-app/index.html"], ["Read the results", "#receipts"], ["Read the case", "#case-brief"]] },
+  { id: "build-a-llm", title: "Build-A-LLM", type: "Experiment",
+    text: "From raw internet text to an AI assistant: cleaning and tokenising web text, then training a tiny language model for 60 seconds on an ordinary processor.",
+    links: [["Code and outputs", GH + "Build-a-LLM"]] },
+ ]},
+ { id: "assignment-3", title: "Assignment 3", projects: [
+  { id: "sycophancy", title: "Sycophancy", type: "Research",
+    text: "Does AI seek truth or approval? Four published studies repeated on current models. The model kept its facts under pressure, but changed its feedback to please the user.",
+    links: [["Read the report", "#sycophancy"]] },
+  { id: "trendslop", title: "Trendslop", type: "Research",
+    text: "Does AI favour fashionable business advice? A published test repeated, then tried on office versus remote work.",
+    links: [["Read the report", "#trendslop"]] },
+  { id: "build-a-replication", title: "Build-A-Replication", type: "Research",
+    text: "When a user's opinion changes an AI's answer, does the AI admit it? A repeat of one finding from Turpin et al. (2023).",
+    links: [["Read the report", "#replication"]] },
+  { id: "simulation", title: "Simulation", type: "Website",
+    text: "An AI interviewer that asks about AI concepts for a business role and ends with feedback. One version is a website, the other runs in a coding agent.",
+    links: [["Open website", "https://michaela249.github.io/Simulation/"], ["Code", GH + "Simulation"]] },
+ ]},
+];

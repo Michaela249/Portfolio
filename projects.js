@@ -22,7 +22,7 @@ const GROUPS = [
     links: [["Read the results", "#research"]] },
   { id: "ml", title: "ML", type: "Experiment",
     text: "Three tasks for machine learning: counting sheep in an aerial photo, finding empty spots on store shelves, and predicting which hotel guests will cancel.",
-    links: [["Read the results", "#ml"]] },
+    links: [["Read the results", "#ml"], ["Open comparison website", "shelves.html"]] },
  ]},
  { id: "assignment-2", title: "Assignment 2", projects: [
   { id: "examstudio", title: "ExamStudio", type: "Website",
